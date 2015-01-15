@@ -1,0 +1,3 @@
+Welcome to the Liberty Robotics Foundation Source Code wiki!
+
+As part of FIRST® Robotics team 1764 we have taken on the task of creating an official looking webpage for the Liberty Robotics Foundation and making it easy and simple to use in order to get information about fundraisers, sponsorships, scholarships, and other opportunities. On the site will be included many pages which display the information about any events or opportunities for anyone interested in robotics.
