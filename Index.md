@@ -1,4 +1,3 @@
-#Index
 The index of the Liberty Robotics Foundation website includes a carousel of images made solely with CSS with HTML skeleton along with information which is overlaid above the images and a header comprised of the gear background on a black field with the Foundation logo in the center.
 ###Page Header
 It also includes a larger header for the page to proudly display the Foundation's logo in a larger order, but was decreased in size, on other pages, due to the overbearing nature of the image. It flows well with the index being as it's a more open and freer page. The smaller bar which is featured on the other pages aid to their simplicity and makes it much easier to gather the information off the page. The header design was given to us by the foundation as was the images which are used in order to make up the header.
